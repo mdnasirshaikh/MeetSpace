@@ -1,2 +1,1 @@
-# MeetSpace
-Room Booker is a web application that allows users to check room availability and book rooms online easily.
+The Room Booker Website is a web-based application developed to make room booking easy and efficient. It allows users to view room details, check availability, and book rooms online through a simple interface. The project was developed as part of my On-Job Training to gain practical experience in web development. It is built using React.js and TypeScript, with Tailwind CSS for design and Vite as the development tool. This project helped me understand real-world frontend development and improved my technical skills.
